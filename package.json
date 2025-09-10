@@ -94,7 +94,7 @@
   },
   "devDependencies": {
     "@antfu/eslint-config": "2.11.5",
-    "@rspack/core": "^0.5.9",
+    "@rspack/core": "^1.0.0",
     "@types/mime-types": "^2.1.4",
     "@types/node": "^20.14.2",
     "@types/webpack-sources": "^3.2.3",
