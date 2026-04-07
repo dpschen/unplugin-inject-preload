@@ -9,7 +9,7 @@
   "devDependencies": {
     "typescript": "^5.4.3",
     "unplugin-inject-preload": "workspace:*",
-    "vite": "^5.2.7",
+    "vite": "^6.4.2",
     "vite-plugin-inspect": "^0.8.3"
   }
 }
